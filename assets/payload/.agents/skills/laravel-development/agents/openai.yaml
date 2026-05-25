@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Development"
+  short_description: "Build verified Laravel features"
+  default_prompt: "Use $laravel-development to design, implement, lint, and test a Laravel feature using the smallest Laravel shape that fits the existing codebase, adding Actions, Data objects, services, repositories, or Livewire boundaries only when they clarify behavior or protect a real boundary."
